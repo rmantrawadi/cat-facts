@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Cat Facts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="background-shapes" aria-hidden="true">
+    <span class="shape shape-1">🐾</span>
+    <span class="shape shape-2">🐱</span>
+    <span class="shape shape-3">🐾</span>
+    <span class="shape shape-4">😺</span>
+    <span class="shape shape-5">🐾</span>
+  </div>
+
+  <main class="container">
+    <header class="header">
+      <div class="logo" aria-hidden="true">🐈</div>
+      <h1 class="title">Random Cat Facts</h1>
+      <p class="subtitle">Tap the button for a purr-fect surprise!</p>
+    </header>
+
+    <section class="fact-card" aria-live="polite">
+      <div class="fact-icon" aria-hidden="true">💡</div>
+      <blockquote class="fact-text" id="factText">
+        Ready for a whisker of wisdom? Hit the button below!
+      </blockquote>
+    </section>
+
+    <button class="btn" id="factBtn" type="button">
+      <span class="btn-icon" aria-hidden="true">✨</span>
+      <span class="btn-label">Show Me a Cat Fact</span>
+    </button>
+
+    <p class="footer-note">Made with love for cat lovers everywhere</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
